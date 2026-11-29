@@ -27,8 +27,8 @@ function callLLM() {
     "사용 가능 시간: 09:00 ~ 18:00",
     "할 일:",
     "- 영어 공부: 중요도 높음, 소요 시간 60분",
-    "- 운동: 중important도 높음, 소요 시간 60분",
-    "- 편 펴기: 중important도 보통, 소요 시간 45분",
+    "- 운동: 중요도 높음, 소요 시간 60분",
+    "- 편 펴기: 중요도 보통, 소요 시간 45분",
     "휴식 시간: 15분씩 2회",
   ].join("\n");
 
@@ -51,8 +51,9 @@ function getApiKey() {
 }
 
 // API Key 설정 함수 (한 번만 실행)
-function setApiKey() {
-  var apiKey = "AIzaSyBfzWojs3htA4XgBCBCD3P7GTuij7JNA9o";
-  PropertiesService.getScriptProperties().setProperty("API_KEY", apiKey);
-  Logger.log("API_KEY가 설정되었습니다.");
-}
+// 주의: 실제 API 키를 여기에 입력하지 말고 PropertiesService에서 설정하세요
+// function setApiKey() {
+//   var apiKey = "여기에_API_KEY_입력";
+//   PropertiesService.getScriptProperties().setProperty("API_KEY", apiKey);
+//   Logger.log("API_KEY가 설정되었습니다.");
+// }
